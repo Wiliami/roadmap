@@ -4,17 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Flexbox</title>
-    <link rel="stylesheet" href="./styles.css">
+    <!-- <link rel="stylesheet" href="./styles.css"> -->
+     <style>
+        body {
+            margin-bottom: 500px;
+        }
+
+        .flexbox {
+            height: 250px;
+            border: 3px solid red;
+            display: flex;
+            margin-bottom: 16x;
+            justify-content: space-between;
+        }
+
+        .flexbox div {
+            border: 2px solid orange;
+            width: 100px;
+            margin: 15px;
+        }
+
+        .flex-container1 {}
+
+     </style>
 </head>
 <body>
-    <div class="flex-container" style="display: flex; justify-content: space-between; height: 100%;">
-        <div class="flex-left">
-            <div style="background-color: darkgrey;">Column left</div>
-        </div>
-
-        <div class="flex-right">
-            <div style="background-color: aquamarine;">Column right</div>
-        </div>
+    <div class="flexbox flex-container1">
+        <div class="div1">1</div>
+        <div class="div2">2</div>
+        <div class="div3">3</div>
+        <div class="div4">4</div>
     </div>
 </body>
 </html>
