@@ -6,34 +6,35 @@
     <title>Flexbox</title>
     <!-- <link rel="stylesheet" href="./styles.css"> -->
      <style>
-        body {
-            margin-bottom: 500px;
-        }
-
-        .flexbox {
-            height: 250px;
-            border: 3px solid red;
+        .container {
+            height: 100vh;
             display: flex;
-            margin-bottom: 16x;
-            justify-content: space-between;
+            flex-flow: row wrap;
         }
 
-        .flexbox div {
-            border: 2px solid orange;
-            width: 100px;
-            margin: 15px;
+        .content {
+            width: 205px;
         }
 
-        .flex-container1 {}
+        img {
+            width: 250px;
+            height: 250px;
+        }
 
      </style>
 </head>
 <body>
-    <div class="flexbox flex-container1">
-        <div class="div1">1</div>
-        <div class="div2">2</div>
-        <div class="div3">3</div>
-        <div class="div4">4</div>
+    <div class="container">
+        <header>
+            <span>Logo</span>
+            <span>Botões</span>
+        </header>
+        <h1>Título</h1>
+        <h2>Subtítulo</h2>
+        <div class="content">
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam sint distinctio ratione numquam tempore praesentium necessitatibus. Doloremque repellat veritatis inventore odio eveniet, ea nisi, dolore pariatur quam vero quis voluptatem?</p>
+            <img src="./public/capa.jpg". alt="Perfil do usuário">
+        </div>
     </div>
 </body>
 </html>
